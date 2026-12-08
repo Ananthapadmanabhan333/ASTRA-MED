@@ -16,6 +16,7 @@ jobs:
   backend:
     name: Backend (pytest)
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     defaults:
       run:
         working-directory: backend
@@ -33,11 +34,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements-dev.txt -c constraints.txt
       - name: Run tests
-        run: pytest -q
+        run: pytest -q -x --durations=10
 
   frontend:
     name: Frontend (lint, typecheck, test)
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     defaults:
       run:
         working-directory: frontend
