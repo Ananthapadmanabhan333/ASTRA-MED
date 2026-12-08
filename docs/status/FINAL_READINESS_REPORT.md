@@ -38,8 +38,8 @@ images were never built here, and no public deployment was made.
 
 FastAPI + PostgreSQL (Alembic) + a Next.js 16 dashboard over REST and WebSocket, with a single API
 process that runs the simulator, AI service, NASA clients, orchestrator and sandbox. Contracts flow
-from Pydantic through OpenAPI to TypeScript types. Diagrams: [docs/RESEARCH_PAPER.md §6–9](docs/RESEARCH_PAPER.md),
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+from Pydantic through OpenAPI to TypeScript types. Diagrams: [docs/RESEARCH_PAPER.md §6–9](../RESEARCH_PAPER.md),
+[docs/ARCHITECTURE.md](../ARCHITECTURE.md), [docs/DEPLOYMENT.md](../DEPLOYMENT.md).
 
 ## AI model evaluation
 
@@ -53,24 +53,24 @@ Simulated data, 3 independent datasets, chronological splits:
 | 90 % interval coverage | 0.89–0.91 |
 | Reproducibility | Identical metrics across retraining runs |
 
-No clinical validation. Details: [docs/SCIENTIFIC_VALIDATION.md](docs/SCIENTIFIC_VALIDATION.md).
+No clinical validation. Details: [docs/SCIENTIFIC_VALIDATION.md](../SCIENTIFIC_VALIDATION.md).
 
 ## NASA dataset inventory
 
 DONKI (3,296 events stored), OSDR EDA (17 missions, 2014–2024), OSDR catalogue (188 studies), the
 MSL RAD cruise dose rate, and NASA HRP references. All URLs were checked on 2026-11-14. The
-api.nasa.gov DONKI proxy returns 404 and the CCMC fallback works. See [docs/DATASETS.md](docs/DATASETS.md).
+api.nasa.gov DONKI proxy returns 404 and the CCMC fallback works. See [docs/DATASETS.md](../DATASETS.md).
 
 ## Security audit results
 
 - **Audit:** every high-severity finding fixed or handled by configuration
-  ([docs/PHASE7_AUDIT.md](docs/PHASE7_AUDIT.md)).
+  ([docs/PHASE7_AUDIT.md](../PHASE7_AUDIT.md)).
 - **Dependencies:** `pip-audit` 0; `npm audit` production 0.
 - **Self-check writes:** need the new `selfcheck:write` permission; reads are audited.
 
 ## Test execution results
 
-[docs/TEST_REPORT.md](docs/TEST_REPORT.md):
+[docs/TEST_REPORT.md](../TEST_REPORT.md):
 
 - **Backend, full suite:** 316 passed; 2 time-of-day test failures, fixed and re-run (102 passed in
   the affected suites).
@@ -84,7 +84,7 @@ api.nasa.gov DONKI proxy returns 404 and the CCMC fallback works. See [docs/DATA
 | Configuration and documentation | Complete |
 | Migrations | Verified |
 | Docker build | Not verified (no Docker engine on this machine) |
-| Public deployment | None. It needs a domain layout with the frontend and API on the same registrable domain. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
+| Public deployment | None. It needs a domain layout with the frontend and API on the same registrable domain. See [docs/DEPLOYMENT.md](../DEPLOYMENT.md) |
 
 ## Documentation inventory
 
@@ -92,8 +92,8 @@ api.nasa.gov DONKI proxy returns 404 and the CCMC fallback works. See [docs/DATA
 
 - README.md
 - CONTRIBUTING.md
-- MASTER_PROJECT_AUDIT.md
-- MASTER_COMPLETION_TRACKER.md
+- docs/status/MASTER_PROJECT_AUDIT.md
+- docs/status/MASTER_COMPLETION_TRACKER.md
 - this report
 
 **docs/:**
@@ -132,15 +132,15 @@ api.nasa.gov DONKI proxy returns 404 and the CCMC fallback works. See [docs/DATA
 4. Open **Guided demo** (`/demo`): choose a scenario and a speed, then **Start**. Watch the 12 steps
    tick, acknowledge the alert and generate the report.
 5. For the operations path, run `python scripts/demo_phase7.py --sync --keep` and follow
-   [docs/competition/DEMO_SCRIPT.md](docs/competition/DEMO_SCRIPT.md).
+   [docs/competition/DEMO_SCRIPT.md](../competition/DEMO_SCRIPT.md).
 
 ## Outstanding risks and blockers
 
 | Risk | Impact | Action |
 | --- | --- | --- |
 | Space Apps FAQ forbids starting work before the event; the history starts 11 November | Eligibility | Ask the Local Lead or the organisers before submitting |
-| AI-generated code must be disclosed | Eligibility and judging | Use and edit the draft in [SUBMISSION.md §2.H](docs/competition/SUBMISSION.md) |
-| No LICENSE file | Apache-2.0 applies by default | Added root [LICENSE](LICENSE) (Apache-2.0) |
+| AI-generated code must be disclosed | Eligibility and judging | Use and edit the draft in [SUBMISSION.md §2.H](../competition/SUBMISSION.md) |
+| No LICENSE file | Apache-2.0 applies by default | Added root [LICENSE](../../LICENSE) (Apache-2.0) |
 | Signed-in UI not visually verified after the latest frontend changes | Possible visual issues | Sign in once in the browser pane, or click through the pages yourself before recording |
 | Docker untested; not deployed | A public link would need more work | Submit the GitHub repository as the final project link |
 | Simulated data only | Validity scoring | State it plainly; it is a strength of the honesty, not something to hide |
