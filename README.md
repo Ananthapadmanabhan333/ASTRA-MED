@@ -52,7 +52,7 @@ There is no clinical validation ([details](docs/SCIENTIFIC_VALIDATION.md)).
 | [Dataset inventory](docs/DATASETS.md) | Every dataset with source, licence, units, processing, limitations |
 | [Demo script](docs/competition/DEMO_SCRIPT.md) · [presentation](docs/competition/PRESENTATION.md) · [30 s video storyboard](docs/competition/VIDEO_STORYBOARD.md) | The ten-step scenario and the pitch |
 | [Deployment guide](docs/DEPLOYMENT.md) · [benchmarks](docs/BENCHMARKS.md) · [technical audit](docs/PHASE7_AUDIT.md) · [readiness report](docs/PHASE7_REPORT.md) | Production readiness |
-| [Final readiness report](FINAL_READINESS_REPORT.md) · [completion tracker](MASTER_COMPLETION_TRACKER.md) · [master audit](MASTER_PROJECT_AUDIT.md) | Current status of every requirement |
+| [Final readiness report](docs/status/FINAL_READINESS_REPORT.md) · [completion tracker](docs/status/MASTER_COMPLETION_TRACKER.md) · [master audit](docs/status/MASTER_PROJECT_AUDIT.md) | Current status of every requirement |
 
 **Documentation set:**
 
