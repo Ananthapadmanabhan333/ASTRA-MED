@@ -170,7 +170,8 @@ async def test_radiation_categories_are_separate_and_never_converted(space_api):
 async def test_timeline_is_utc_ordered_and_nearby_offsets_are_exact(space_api):
     client, app, _ = space_api
     await client.post("/api/space/sync", json={"source": "donki"})
-    end = datetime.now(UTC)
+    # Pinned to the window holding the recorded DONKI fixtures (Oct 2026); "now - 30 days" ages out of them.
+    end = datetime(2026, 10, 31, tzinfo=UTC)
     t = (await client.get("/api/space/timeline", params={"astronaut_id": "AST-01", "start": (end - timedelta(days=30)).isoformat(),
                                                          "end": end.isoformat()})).json()
     assert t["mode"] == "mission" and {lane["key"] for lane in t["lanes"]} >= {"space_weather", "crew_alerts", "ai"}
