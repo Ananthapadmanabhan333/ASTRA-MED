@@ -4,7 +4,7 @@
 
 This audit maps the master brief's nine areas to what exists, and lists what was added in this pass
 (phase 8). The detailed code-level audit, with severities, file references and fix status, is
-[docs/PHASE7_AUDIT.md](docs/PHASE7_AUDIT.md): 65 findings, every high-severity one fixed or handled
+[docs/PHASE7_AUDIT.md](../PHASE7_AUDIT.md): 65 findings, every high-severity one fixed or handled
 in configuration. It is not repeated here.
 
 ## Area by area
@@ -29,10 +29,10 @@ in configuration. It is not repeated here.
 | Loading, error and empty states | Present on data views; gaps fixed in phase 7; the new pages use the shared state components |
 | Nonfunctional buttons and placeholders | None found by the code audit. A signed-in visual walkthrough is still pending (a manual sign-in is needed) |
 | Duplicate components | Small duplicates (tone maps, date helpers, pill components) and three unused shadcn components remain (low; listed in the audit) |
-| Missing backend logic or database relationships | All crew tables reference `astronauts` with cascade; the new `crew_self_reports` follows the same pattern ([DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md)) |
+| Missing backend logic or database relationships | All crew tables reference `astronauts` with cascade; the new `crew_self_reports` follows the same pattern ([DATABASE_SCHEMA.md](../DATABASE_SCHEMA.md)) |
 | Unused dependencies | `next-themes` is effectively unused; backend dependencies are all used |
-| Security | See [SECURITY.md](docs/SECURITY.md) and the audit. `pip-audit` 0; `npm audit` production 0, development no critical or high |
-| Performance | See [BENCHMARKS.md](docs/BENCHMARKS.md) |
+| Security | See [SECURITY.md](../SECURITY.md) and the audit. `pip-audit` 0; `npm audit` production 0, development no critical or high |
+| Performance | See [BENCHMARKS.md](../BENCHMARKS.md) |
 | Inconsistent UI | One design system (dark navy, cyan, restrained amber), shared cards, chips and states; no full redesign was done in phase 8 |
 
 ## Prioritised task list (this pass)
