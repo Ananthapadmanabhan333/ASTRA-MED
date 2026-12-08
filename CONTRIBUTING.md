@@ -36,4 +36,4 @@ cd frontend && npm install && npm test && npm run typecheck && npm run lint && n
 
 See [README.md](README.md#repository-layout) and the
 [architecture](docs/ARCHITECTURE.md). Open work is tracked in
-[MASTER_COMPLETION_TRACKER.md](MASTER_COMPLETION_TRACKER.md).
+[docs/status/MASTER_COMPLETION_TRACKER.md](docs/status/MASTER_COMPLETION_TRACKER.md).
